@@ -11,6 +11,7 @@ venv/
 
 # Dataset files
 data/*.csv
+results/error_analysis_samples.csv
 
 # Trained models
 models/
