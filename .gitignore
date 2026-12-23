@@ -8,15 +8,18 @@ __pycache__/
 # Virtual environments
 venv/
 .env/
+.venv/
 
 # Dataset files
 data/*.csv
-results/error_analysis_samples.csv
 
 # Trained models
 models/
 *.pkl
 *.safetensors
+
+# Sensitive or raw text analysis files
+results/error_analysis_samples.csv
 
 # System files
 .DS_Store
