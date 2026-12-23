@@ -1,0 +1,4 @@
+Model,Accuracy,OFF Precision,OFF Recall,OFF F1,Macro F1,Weighted F1
+Original Logistic Regression,0.7895,0.781,0.3417,0.4754,0.6719,0.7587
+Balanced Logistic Regression,0.7628,0.5698,0.6125,0.5904,0.7117,0.7653
+BERT,0.8372,0.688,0.7625,0.7233,0.804,0.8396
